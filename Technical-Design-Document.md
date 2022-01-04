@@ -61,21 +61,61 @@ Programming Language: C#
 
 ## 3 Technical Feature
 
-### 3.1 Gravity pada objek-objek dalam game
+### 3.1 Auto collect system
 
-#### 3.1.1 Implementation 1 – Physics 2D Unity
+#### 3.1.1 Implementation 1 –
 
-#### 3.1.2 Solution 2
+#### 3.1.2 Implementation 2 -
 
 #### 3.1.3 Selected Implementation
 
-### 3.2 Trail
+### 3.2 Incremental tap
 
-#### 3.2.1 Implementation 1 – Instantiate image object
+#### 3.2.1 Implementation 1 –
 
-#### 3.2.2 Implementation 2 – Trail renderer
+#### 3.2.2 Implementation 2 – 
 
 #### 3.2.3 Selected Implementation
+
+### 3.3 Upgrade Level
+
+#### 3.3.1 Implementation 1 –
+
+#### 3.3.2 Implementation 2 – 
+
+#### 3.3.3 Selected Implementation
+
+### 3.4 Unlock resources
+
+#### 3.4.1 Implementation 1 –
+
+#### 3.4.2 Implementation 2 – 
+
+#### 3.4.3 Selected Implementation
+
+### 3.5 Achievement
+
+#### 3.5.1 Implementation 1 –
+
+#### 3.5.2 Implementation 2 – 
+
+#### 3.5.3 Selected Implementation
+
+### 3.6 Save/Load user progress lokal
+
+#### 3.6.1 Implementation 1 –
+
+#### 3.6.2 Implementation 2 – 
+
+#### 3.6.3 Selected Implementation
+
+### 3.7 Save/Load user progress cloud
+
+#### 3.7.1 Implementation 1 –
+
+#### 3.7.2 Implementation 2 – 
+
+#### 3.7.3 Selected Implementation
 
 <br>
 
