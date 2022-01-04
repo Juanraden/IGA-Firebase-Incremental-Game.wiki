@@ -17,6 +17,14 @@ Incremental Game ditargetkan untuk pemain casual, terutama penggemar game *mobil
 Target utama dalam game ini adalah untuk mengumpulkan koin sebanyak mungkin dan membeli semua barang di dalam game yang dapat dibeli. Pemain mengumpulkan koin untuk membeli *upgrade* yang meningkatkan penghasilan koin per klik maupun otomatisnya sehingga pemain dapat membeli *upgrade* yang lebih tinggi dan seterusnya hingga semua barang terbeli.
 
 ### 1.2 Project Scope
+Pada game ini akan diimplementasikan fitur - fitur berikut :
+* Auto collect system
+* Incremental tap
+* Upgrade level
+* Unlock resources
+* Achievement
+* Save/Load user progress lokal
+* Save/Load user progress cloud
 
 <br>
 
