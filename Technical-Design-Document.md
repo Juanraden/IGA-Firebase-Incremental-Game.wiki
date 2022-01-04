@@ -88,12 +88,10 @@ Membuat game object image yang berperan sebagai area untuk membaca tap dari pema
 <br>
 
 ### 3.3 Upgrade Level
+Pemain dapat mengupgrade level dari resources yang telah mereka buka sehingga penghasilan koin otomatis maupun per tap pemain bertambah.
 
-#### 3.3.1 Implementation 1 –
-
-#### 3.3.2 Implementation 2 – 
-
-#### 3.3.3 Selected Implementation
+#### 3.3.1 Implementation – Button
+Membuat button dengan onClick() listener yang akan memanggil fungsi UpgradeLevel() untuk menambahkan level dari resources yang diupgrade.
 
 <br>
 
