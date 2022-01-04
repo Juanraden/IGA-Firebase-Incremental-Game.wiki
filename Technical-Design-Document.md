@@ -31,6 +31,8 @@ Pada game ini akan diimplementasikan fitur - fitur berikut :
 ## 2 Technical Overview
 
 ### 2.1 Target System Requirements
+Platform/OS: Android 4.1 API level 16 <br>
+RAM: 512MB
 
 ### 2.2 Tools Used
 
