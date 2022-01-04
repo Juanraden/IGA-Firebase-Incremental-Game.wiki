@@ -35,6 +35,12 @@ Platform/OS: Android 4.1 API level 16 <br>
 RAM: 512MB
 
 ### 2.2 Tools Used
+Users | Tools | Uses 
+--- | --- | ---
+Programmer | Java SDK | jdk_v1.8.0 and jre_v1.8.0
+Programmer | Unity | Ver 2018.3.3f1
+Programmer | Android SDK | Build-Tools 28.0.3
+Programmer | Firebase Unity SDK | FirebaseAnalytics & FirebaseStorage
 
 ### 2.3 Engines & Middleware
 
