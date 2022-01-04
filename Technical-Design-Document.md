@@ -104,12 +104,10 @@ Membuat Game Object dari masing-masing resources sehingga yang sebelumnya belum 
 <br>
 
 ### 3.5 Achievement
+Pemain dapat memperoleh penghargaan setelah melakukan tugas tertentu seperti mengeklik sebanyak X kali maupun setelah membuka resource tertentu.
 
-#### 3.5.1 Implementation 1 –
-
-#### 3.5.2 Implementation 2 – 
-
-#### 3.5.3 Selected Implementation
+#### 3.5.1 Implementation – Achievement Controller
+Membuat Achievement Controller yang memiliki method untuk mengecek apakah suatu kondisi achievement sudah terpenuhi dan akan menampilkan achievement tersebut ke layar. Method ini dapat dipanggil di kelas lain yang berpotensi untuk membuka suatu achievement.
 
 <br>
 
