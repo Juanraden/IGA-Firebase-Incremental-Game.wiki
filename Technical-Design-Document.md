@@ -46,6 +46,10 @@ Programmer | Firebase Unity SDK | FirebaseAnalytics & FirebaseStorage
 Game ini akan dibuat dengan menggunakan Unity2D game engine
 
 ### 2.4 File Format
+Assets | Format file | Description 
+--- | --- | ---
+Sprites | .png | Images used in game
+Scripts | .cs | Game scripts
 
 ### 2.5 Technical Code
 
