@@ -130,7 +130,7 @@ Membuat Proyek di Firebase untuk penyimpanan cloud statistik dan juga progres pe
 ## 4 Technical Design
 
 ### 4.1 Class Diagram
-![image](https://user-images.githubusercontent.com/87130305/148095058-5b8d5cf8-1a23-402d-9b8e-80426b4a3cb0.png)
+![Untitled Diagram drawio (4)](https://user-images.githubusercontent.com/87130305/148095273-24c5f602-0142-4e43-a17e-e134729460d4.png)
 
 <br>
 
