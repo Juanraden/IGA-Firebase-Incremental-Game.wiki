@@ -137,22 +137,5 @@ Membuat Proyek di Firebase untuk penyimpanan cloud statistik dan juga progres pe
 
 ## 5 Administrative Data
 
-### 5.1 Server
-
-### 5.2 Database
-
-### 5.3 Other
-
-<br>
-
-## 6 Reusable Codes
-
-### 6.1 Object Pools module
-
-#### 6.1.1 Description
-
-#### 6.1.2 How To Use
-
-<br>
-
-## 7 Other Notes
+### 5.1 Firebase
+Email: juanraden@gmail.com
