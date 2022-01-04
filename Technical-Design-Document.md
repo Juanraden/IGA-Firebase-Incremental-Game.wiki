@@ -1,5 +1,3 @@
-# Technical Design Document
----
 # [Incremental Game]
 <br>
 
