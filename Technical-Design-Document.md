@@ -72,12 +72,10 @@ Programming Language: C#
 ## 3 Technical Feature
 
 ### 3.1 Auto collect system
+Pemain akan mendapatkan gold secara otomatis tiap detiknya meskipun jumlah koin yang didapatkan lebih sedikit dibandingkan ketika pemain mengklik sendiri.
 
-#### 3.1.1 Implementation 1 –
-
-#### 3.1.2 Implementation 2 -
-
-#### 3.1.3 Selected Implementation
+#### 3.1.1 Implementation - Game Manager
+Membuat script GameManager dengan fungsi CollectPerSecond() yang akan dipanggil di dalam method Update() dengan Time.unscaledDeltaTime yang akan menghitung waktu secara terus menerus sehingga fungsi CollectPerSecond() akan terpanggil setiap 1 detik. Untuk jumlah koin yang diperoleh akan bergantung pada level dan jenis resources yang sudah dibuka/dibeli.
 
 <br>
 
