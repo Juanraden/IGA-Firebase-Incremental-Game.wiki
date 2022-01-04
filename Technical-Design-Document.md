@@ -16,6 +16,8 @@ Incremental Game merupakan game *idle clicker* di mana pemain menekan layar smar
 Incremental Game ditargetkan untuk pemain casual, terutama penggemar game *mobile* ringan yang dapat dimainkan disela-sela aktivitas para pemain.
 Target utama dalam game ini adalah untuk mengumpulkan koin sebanyak mungkin dan membeli semua barang di dalam game yang dapat dibeli. Pemain mengumpulkan koin untuk membeli *upgrade* yang meningkatkan penghasilan koin per klik maupun otomatisnya sehingga pemain dapat membeli *upgrade* yang lebih tinggi dan seterusnya hingga semua barang terbeli.
 
+<br>
+
 ### 1.2 Project Scope
 Pada game ini akan diimplementasikan fitur - fitur berikut :
 * Auto collect system
@@ -34,6 +36,8 @@ Pada game ini akan diimplementasikan fitur - fitur berikut :
 Platform/OS: Android 4.1 API level 16 <br>
 RAM: 512MB
 
+<br>
+
 ### 2.2 Tools Used
 Users | Tools | Uses 
 --- | --- | ---
@@ -42,14 +46,20 @@ Programmer | Unity | Ver 2018.3.3f1
 Programmer | Android SDK | Build-Tools 28.0.3
 Programmer | Firebase Unity SDK | FirebaseAnalytics & FirebaseStorage
 
+<br>
+
 ### 2.3 Engines & Middleware
 Game ini akan dibuat dengan menggunakan Unity2D game engine
+
+<br>
 
 ### 2.4 File Format
 Assets | Format file | Description 
 --- | --- | ---
 Sprites | .png | Images used in game
 Scripts | .cs | Game scripts
+
+<br>
 
 ### 2.5 Technical Code
 
