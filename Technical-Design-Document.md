@@ -88,20 +88,18 @@ Membuat game object image yang berperan sebagai area untuk membaca tap dari pema
 <br>
 
 ### 3.3 Upgrade Level
-Pemain dapat mengupgrade level dari resources yang telah mereka buka sehingga penghasilan koin otomatis maupun per tap pemain bertambah.
+Pemain dapat mengupgrade level dari resources yang telah mereka buka dengan biaya koin tertentu sehingga penghasilan koin otomatis maupun per tap pemain bertambah.
 
 #### 3.3.1 Implementation – Button
-Membuat list button di samping layar dari masing-masing resources yang telah dibuka pemain. Tiap button diberi onClick() listener yang akan memanggil fungsi UpgradeLevel() ketika tombol ditekan sehingga dapat menambahkan level dari resources yang dipilih.
+Membuat list button di samping layar dari masing-masing resources yang telah dibuka pemain. Tiap button diberi onClick() listener yang akan memanggil fungsi UpgradeLevel() ketika tombol ditekan sehingga dapat menambahkan level dari resources yang dipilih jika koin pemain mencukupi.
 
 <br>
 
 ### 3.4 Unlock resources
+Pemain dapat membuka (unlock) resources dengan tingkat yang lebih tinggi yang menghasilkan lebih banyak koin dengan biaya yang sudah ditentukan game.
 
-#### 3.4.1 Implementation 1 –
-
-#### 3.4.2 Implementation 2 – 
-
-#### 3.4.3 Selected Implementation
+#### 3.4.1 Implementation – Active/Deadactive Game Object
+Membuat Game Object dari masing-masing resources sehingga yang sebelumnya belum aktif dapat diaktifkan/dibuka dengan menggunakan button yang sudah diberi onClick() listener yang akan memanggil fungsi unlockResource().
 
 <br>
 
