@@ -80,12 +80,10 @@ Membuat script GameManager dengan fungsi CollectPerSecond() yang akan dipanggil 
 <br>
 
 ### 3.2 Incremental tap
+Pemain akan mendapatkan sejumlah koin setiap kali pemain menekan atau mengeklik layar yang sudah ditentukan (Tap Area).
 
-#### 3.2.1 Implementation 1 –
-
-#### 3.2.2 Implementation 2 – 
-
-#### 3.2.3 Selected Implementation
+#### 3.2.1 Implementation – Tap Area
+Membuat game object image yang berperan sebagai area untuk membaca tap dari pemain dengan fungsi onPointerDown() yang kemudian akan memanggil fungsi CollectByTap().
 
 <br>
 
