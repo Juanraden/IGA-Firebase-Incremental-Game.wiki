@@ -135,6 +135,7 @@ Membuat Proyek di Firebase untuk penyimpanan cloud statistik dan juga progres pe
 <br>
 
 ### 4.2 Activity Diagram
+![Untitled Diagram drawio (5)](https://user-images.githubusercontent.com/87130305/148099964-c641acb1-783c-4e8e-a832-824e35ff17ab.png)
 
 <br>
 
