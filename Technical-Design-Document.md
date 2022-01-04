@@ -114,18 +114,16 @@ Membuat Achievement Controller yang memiliki method untuk mengecek apakah suatu 
 ### 3.6 Save/Load user progress lokal
 Pemain dapat menyimpan dan melanjutkan progress game mereka di perangkat mobile masing-masing secara lokal tanpa membutuhkan koneksi internet.
 
-#### 3.6.1 Implementation - playerPrefs
+#### 3.6.1 Implementation - PlayerPrefs
 Memanfaatkan PlayerPrefs yang telah disediakan oleh Unity untuk menyimpan data aplikasi ke dalam format JSON yang berbentuk key-value. Value akan diserialize menggunakan System.Serializable menjadi string untuk disimpan, lalu dideserialize kembali menjadi object agar dapat diload.
 
 <br>
 
 ### 3.7 Save/Load user progress cloud
+Pemain dapat menyimpan dan mengambil progress game mereka melalui cloud sehingga lebih aman dan dapat mengurangi penggunaan memori perangkat.
 
-#### 3.7.1 Implementation 1 –
-
-#### 3.7.2 Implementation 2 – 
-
-#### 3.7.3 Selected Implementation
+#### 3.7.1 Implementation – Firebase
+Membuat Proyek di Firebase untuk penyimpanan cloud statistik dan juga progres pemain. Data pemain akan diproses ke dalam bentuk JSON untuk disimpan, Lalu konversi data JSON tersebut ke class User Progress Data untuk diload. Jika file JSON tidak ditemukan, maka game akan diload dari penyimpanan lokal dan kemudian akan diunggah ke penyimpanan cloud Firebase.
 
 <br>
 
