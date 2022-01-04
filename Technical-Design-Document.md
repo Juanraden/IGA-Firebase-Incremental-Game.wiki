@@ -131,6 +131,8 @@ Membuat Proyek di Firebase untuk penyimpanan cloud statistik dan juga progres pe
 
 ### 4.1 Class Diagram
 
+<br>
+
 ### 4.2 Activity Diagram
 
 <br>
