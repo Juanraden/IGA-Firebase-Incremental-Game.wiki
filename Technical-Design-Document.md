@@ -69,6 +69,8 @@ Programming Language: C#
 
 #### 3.1.3 Selected Implementation
 
+<br>
+
 ### 3.2 Incremental tap
 
 #### 3.2.1 Implementation 1 –
@@ -76,6 +78,8 @@ Programming Language: C#
 #### 3.2.2 Implementation 2 – 
 
 #### 3.2.3 Selected Implementation
+
+<br>
 
 ### 3.3 Upgrade Level
 
@@ -85,6 +89,8 @@ Programming Language: C#
 
 #### 3.3.3 Selected Implementation
 
+<br>
+
 ### 3.4 Unlock resources
 
 #### 3.4.1 Implementation 1 –
@@ -92,6 +98,8 @@ Programming Language: C#
 #### 3.4.2 Implementation 2 – 
 
 #### 3.4.3 Selected Implementation
+
+<br>
 
 ### 3.5 Achievement
 
@@ -101,6 +109,8 @@ Programming Language: C#
 
 #### 3.5.3 Selected Implementation
 
+<br>
+
 ### 3.6 Save/Load user progress lokal
 
 #### 3.6.1 Implementation 1 –
@@ -108,6 +118,8 @@ Programming Language: C#
 #### 3.6.2 Implementation 2 – 
 
 #### 3.6.3 Selected Implementation
+
+<br>
 
 ### 3.7 Save/Load user progress cloud
 
