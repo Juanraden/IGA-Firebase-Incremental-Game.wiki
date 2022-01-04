@@ -43,6 +43,7 @@ Programmer | Android SDK | Build-Tools 28.0.3
 Programmer | Firebase Unity SDK | FirebaseAnalytics & FirebaseStorage
 
 ### 2.3 Engines & Middleware
+Game ini akan dibuat dengan menggunakan Unity2D game engine
 
 ### 2.4 File Format
 
