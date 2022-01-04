@@ -13,6 +13,8 @@ Time | Ver | Author | Changes
 Incremental Game merupakan game *idle clicker* di mana pemain menekan layar smartphone mereka untuk mendapatkan koin yang dapat digunakan untuk membeli sesuatu di dalam game. Game ini juga disebut *idle* game ini dapat memperoleh koin secara otomatis sehingga pemain dapat bersantai ketika memainkan game ini. Barang yang dapat dibeli di game ini antara lain peningkatan jumlah koin yang didapat per klik maupun peningkatan jumlah koin yang diperoleh game secara otomatis.
 
 ### 1.1 Purpose & Objective
+Incremental Game ditargetkan untuk pemain casual, terutama penggemar game *mobile* ringan yang dapat dimainkan disela-sela aktivitas para pemain.
+Target utama dalam game ini adalah untuk mengumpulkan koin sebanyak mungkin dan membeli semua barang di dalam game yang dapat dibeli. Pemain mengumpulkan koin untuk membeli *upgrade* yang meningkatkan penghasilan koin per klik maupun otomatisnya sehingga pemain dapat membeli *upgrade* yang lebih tinggi dan seterusnya hingga semua barang terbeli.
 
 ### 1.2 Project Scope
 
