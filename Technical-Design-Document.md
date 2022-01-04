@@ -112,12 +112,10 @@ Membuat Achievement Controller yang memiliki method untuk mengecek apakah suatu 
 <br>
 
 ### 3.6 Save/Load user progress lokal
+Pemain dapat menyimpan dan melanjutkan progress game mereka di perangkat mobile masing-masing secara lokal tanpa membutuhkan koneksi internet.
 
-#### 3.6.1 Implementation 1 –
-
-#### 3.6.2 Implementation 2 – 
-
-#### 3.6.3 Selected Implementation
+#### 3.6.1 Implementation - playerPrefs
+Memanfaatkan PlayerPrefs yang telah disediakan oleh Unity untuk menyimpan data aplikasi ke dalam format JSON yang berbentuk key-value. Value akan diserialize menggunakan System.Serializable menjadi string untuk disimpan, lalu dideserialize kembali menjadi object agar dapat diload.
 
 <br>
 
